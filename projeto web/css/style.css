@@ -1,0 +1,222 @@
+:root {
+    --primary: #04d6cf;
+    --darck-bg: #0d1117;
+    --light-text: #E6F1F1;
+
+}
+
+.fixed{
+    background-color: var(--darck-bg);
+    position:fixed;
+    border: none;
+    margin-left: 120px;
+    top: 0px;
+    font-size: 50px;
+    color: var(--darck-bg);
+}
+
+
+*{margin: 0; padding: 0; box-sizing: border-box; font-family: 'poppins', sans-serif;}
+
+body{background-color: var(--darck-bg); color: var(--light-text); overflow-x: hidden;}
+
+.container{max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+.titulo_baixo{ text-align: center; padding: 30px; border-radius: 50px; background-color: #04d6cf17;}
+
+
+.header-container{ height: 80px; display: flex; align-items: center; justify-content: space-between;}
+
+.header-menu{
+    display: flex; gap: 30px; padding: 12px 30px ;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+    border-radius: 40px; border: 1px solid rgba(174, 0, 255, 0.2 );
+}
+
+.item-menu {color: var(--light-text); text-decoration: none; font-weight: 500; transition: 0.3s; padding: 15px; }
+.item-menu:hover {color: var(--primary); }
+
+
+.hero{ height: calc(100vh - 80px); display: flex; align-items: center; text-align: center; position: relative; }
+
+.video {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; z-index: -2;
+}
+
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+    gap: 25px;
+   
+
+}
+
+.card{ width: 85%; background: #161b22;  border-radius: 8px; overflow: hidden; text-decoration: none; transition: 0.3s; margin: 25px; }
+.card:hover { transform: translateY(-10px); box-shadow: 0 0 50px #04d6cf;} /*o tanto que vai pra cima*/
+
+.card img { width: 100%; aspect-ratio: 3/4; object-fit: cover; opacity: 0.7; transition: 0.3s; }
+.card:hover img {opacity: 1; transform: scale(1.05); } /*quando o mouse passa oq muda e a imagem*/
+
+.alinhar{ width: 120000px; height: 190px;      display: flex; }
+
+
+.card-engine-info  { height: 200px; width: 325px;  margin-left:370px;     padding: 20px ; text-align:center;  color: var(--light-text);background-color:#04d6cf0e;}
+.card-engine2-info { width: 325px;  margin-left: 70px;     padding: 20px ; text-align:center;  color: var(--light-text); background-color:#04d6cf0e }
+.card-engine3-info { width: 325px;  margin-left: 75px;     padding: 20px ; text-align:center;  color: var(--light-text); background-color:#04d6cf0e }
+.card-engine-info:hover{transform:translateY(-10px) ;transform:scale(1.10); box-shadow: 0 0 50px #04d6cf; transition: 0.3s;}
+.card-engine2-info:hover{transform:translateY(-10px) ;transform:scale(1.10); box-shadow: 0 0 50px #04d6cf; transition: 0.3s;}
+.card-engine3-info:hover{transform:translateY(-10px) ;transform:scale(1.10); box-shadow: 0 0 50px #04d6cf; transition: 0.3s;}
+
+
+
+.newsletter-form{ max-width: 500px; margin:40px auto 0; }
+.newsletter-form input{ flex: 1 ; border-radius: 8px; background-color: rgba(255,255,255,0,05); border:1px solid #30363d; color: white; } 
+.newsletter-form button{ padding: 15px 30px; background-color: var(--primary); border: none; border-radius: 8px; font-weight: bold; cursor: pointer; transition:0.3s; }
+.newsletter-form :hover{ transform:translateY(-5px) ;transform:scale(1.10); box-shadow: 0 0 10px #cacaca; transition: 0.3s; }
+
+
+
+
+
+/*loja*/
+
+.container-loja{
+    display: block;
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 100px;
+}
+
+.botao-loja{ position: absolute; width: 240px; height: 100px; margin-left: 650px; margin-top: 200px; background-image:url(/imagens/dedo.png); background-size: cover; background-position: center;}
+
+.card-loja { width: 100%; background: #161b22;  border-radius: 8px; overflow: hidden; text-decoration: none; transition: 0.3s; margin: 25px; }
+.card-loja img { width: 40%; height: 300px; aspect-ratio: 3/4; object-fit: cover; opacity: 0.7; transition: 0.3s;  }
+.card-loja:hover img {opacity: 1; transform: scale(1.05); } 
+    
+
+
+
+
+
+/* SUPORTE*/
+
+.suporte_container{ 
+    max-width: 910px;
+    margin: 0 auto;
+    background-color: rgba(48, 48, 48, 0.637);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #04d6cf6b;
+    text-align: center;
+    height: 1130px;
+    
+    
+}
+label{
+    background-color: #04d6cf6b;
+    display: block; 
+    padding:20px;
+    margin:25px;
+    box-shadow: 0 0 10px #04d6cf;;
+    background-color: rgb(24, 24, 24);
+}
+
+textarea{ 
+    color: white;
+    background-color: rgba(0, 0, 0, 0.562);
+    width: 500px;
+    display: block;
+    padding: 18px;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+textarea:hover{transform:translateY(-5px) ;transform:scale(1.10);transition: 0.3s; }
+
+.bottam{ 
+    text-align: center;
+    width: 100px;
+    height: 50px;
+    margin: 0px;
+    color: #04d6cf;
+}
+.buttam:hover{ background-color: #04d6cf69; color: var(--light-text);    transform:translateY(-5px) ;transform:scale(1.10);transition: 0.3s; }
+
+
+.bloco1{
+    border-radius: 20px;
+    margin: 50px;
+    background-color: rgba(0, 0, 0, 0.664);
+    padding: 40px;
+    display: grid;
+    box-shadow:0 0 20px rgb(58, 58, 58);
+    height: 250px;
+}
+
+
+.h1-s{ 
+    background-color: rgba(0, 0, 0, 0.315);
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 0 5px rgb(94, 93, 93);;
+
+
+}
+
+
+/*inscricao */
+
+.inscrevase-container{
+    max-width: 830px;
+    margin: 0 auto;
+    background-color: rgba(48, 48, 48, 0.637);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #0a0091;
+    text-align: center;
+    height: 855px
+
+
+}
+
+label{
+    background-color: #04d6cf6b;
+    display: block; 
+    padding: 20px;
+    margin:25px;
+    box-shadow: 0 0 2px #c2c2c296;;
+    background-color: rgb(24, 24, 24);
+ }
+ 
+textarea:hover{transform:translateY(-5px) ;transform:scale(1.10);transition: 0.3s; }
+
+.buttam{ 
+    text-align: center;
+    width: 100px;
+    height: 50px;
+    margin:0px;
+    color: #04d6cf;
+    background-color: black;
+}
+.buttam:hover{ background-color: #04d6cf69; color: var(--light-text);    transform:translateY(-5px) ;transform:scale(1.10);transition: 0.3s; }
+
+.bloco{
+    border-radius: 20px;
+    margin: 40px;
+    padding: 40px;
+    display: grid;
+    height: 250px;
+}
+
+.h1-i{ 
+    background-color: rgba(0, 0, 0, 0.315);
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 0 5px rgb(94, 93, 93);;
+}
+
+
